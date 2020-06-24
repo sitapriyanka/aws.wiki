@@ -1,4 +1,4 @@
-AWS Lambda is a computing service that runs developer code in response to events and manages compute resources for them.
+AWS Lambda is a computing service that **runs developer code in response to events** and manages compute resources for them.
 
 * **Execute Code Virtually**
 * **Pay only for the compute time and memory you consume.**
@@ -16,9 +16,12 @@ for example, AWS Lambda in N.Virginia region has [**lambda.us-east-1.amazonaws.c
 Example 1- Creating a simple lambda and executed it through management console.
 Example 2- Create a apigateway endpoint and invoking lambda from that gateway endpoint through management console.
 it is difficult to create complex lambda and apigateways using management console. 
-**ServerlessFramework.com** can be used to create serverless frameworks. 
 
-**npm install serverless**
+
+***
+> **ServerlessFramework.com** can be used to create serverless frameworks. 
+> **npm install serverless**
+
 
 
 
