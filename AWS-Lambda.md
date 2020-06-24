@@ -58,7 +58,14 @@ example context object is which has details about request and execution limits.
 * Default time allocation is 6 ms. 
 * **serverless  invoke local  --function=helloWorld --path=event.json** this command is to pass event to lambda function
 
+* console.log() statement logs into CloudWatch while running a lambda function in aws. 
+* **serverless logs --function=helloWorld** To get the logs we can use serverless command.
+> * That's why if you observe while creating a lambda function it asks for a role to create and if you see the default role that it creates 
+>   it has read and write policy on cloud watch. because lambda logs be default goes to cloudwatch. so cloudwatch needs access to write and read on cloud watch.
+***
 
+
+ 
 
 
 
