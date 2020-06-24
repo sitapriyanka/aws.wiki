@@ -4,7 +4,7 @@ AWS Lambda is a computing service that **runs developer code in response to even
 * **Pay only for the compute time and memory you consume.**
 * **No management headache of servers**
 * **Scales automatically**
-
+';]']90
 Pay per use pricing:
 First 1 million requests are free
 Request Charges- 1 cent for every 50000 requests
@@ -30,6 +30,9 @@ Some Useful Commands
 * **serverless config credentials --provider=aws --key=AKIAU7KRRUPRJBUCKN56 --secret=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**   To Configure AWS 
 Credentials
 *  **serverless create --template=HelloWorld**   To Create a new project using template
+*  **serverless deploy** this creates a cloudformation stack templates and execute them in aws
+*  **serverless invoke helloworld** this executes hello world lambda function in aws
+* **serverless invoke local helloworld** this executes function hello world locally.
 
 
 
