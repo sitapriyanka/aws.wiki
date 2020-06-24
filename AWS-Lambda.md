@@ -27,9 +27,9 @@ Some Useful Commands
 
 *  **npm install -g serverless** 
        if we use -g serverless command is available in any location
-* serverless config credentials --provider=aws --key=AKIAU7KRRUPRJBUCKN56 --secret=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**   **To Configure AWS 
-Credentials** 
-*  serverless create --template=HelloWorld   **To Create a new project using template**
+* **serverless config credentials --provider=aws --key=AKIAU7KRRUPRJBUCKN56 --secret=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**   To Configure AWS 
+Credentials
+*  **serverless create --template=HelloWorld**   To Create a new project using template
 
 
 
