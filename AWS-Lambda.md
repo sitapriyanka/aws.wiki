@@ -13,8 +13,12 @@ Compute charges - 0.0000167 for every GB second free tire 4,00,000 gb-s
 If you use a service specific to a region the service will have region-specific endpoint. 
 for example, AWS Lambda in N.Virginia region has [lambda.us-east-1.amazonaws.com](lambda.us-east-1.amazonaws.com)
 
+Example 1- Creating a simple lambda and executed it through management console.
+Example 2- Create a apigateway endpoint and invoking lambda from that gateway endpoint through management console.
+it is difficult to create complex lambda and apigateways using management console. 
 ServerlessFramework.com can be used to create serverless frameworks. 
 
+**npm install serverless**
 
 
 
