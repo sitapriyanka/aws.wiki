@@ -19,8 +19,19 @@ it is difficult to create complex lambda and apigateways using management consol
 
 
 ***
-> **ServerlessFramework.com** can be used to create serverless frameworks. 
-> **npm install serverless**
+*  **ServerlessFramework.com** can be used to create serverless frameworks. 
+***
+
+Some Useful Commands
+***
+
+*  **npm install -g serverless** 
+       if we use -g serverless command is available in any location
+* serverless config credentials --provider=aws --key=AKIAU7KRRUPRJBUCKN56 --secret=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**   **To Configure AWS 
+Credentials** 
+*  serverless create --template=HelloWorld   **To Create a new project using template**
+
+
 
 
 
