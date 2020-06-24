@@ -38,20 +38,20 @@ What is event, context, callback in AWSLambda function signature
 ***
 event is a object that we send during triggering
 example context object is which has details about request and execution limits.
-> context is  {
->   awsRequestId: 'id',
->   invokeid: 'id',
->   logGroupName: '/aws/lambda/lambda-dev-helloWorld',
->   logStreamName: '2015/09/22/[HEAD]13370a84ca4ed8b77c427af260',
->   functionVersion: 'HEAD',
->   isDefaultFunctionVersion: true,
->   functionName: 'lambda-dev-helloWorld',
->   memoryLimitInMB: '1024',
->   succeed: [Function: succeed],
->   fail: [Function: fail],
->   done: [Function: done],
->   getRemainingTimeInMillis: [Function: getRemainingTimeInMillis]
-> }
+* > context is  {
+* >   awsRequestId: 'id',
+* >   invokeid: 'id',
+* >   logGroupName: '/aws/lambda/lambda-dev-helloWorld',
+* >   logStreamName: '2015/09/22/[HEAD]13370a84ca4ed8b77c427af260',
+* >   functionVersion: 'HEAD',
+* >   isDefaultFunctionVersion: true,
+* >   functionName: 'lambda-dev-helloWorld',
+* >   memoryLimitInMB: '1024',
+* >   succeed: [Function: succeed],
+* >   fail: [Function: fail],
+* >   done: [Function: done],
+* >   getRemainingTimeInMillis: [Function: getRemainingTimeInMillis]
+* > }
 
 * Default time allocation is 6 ms. 
 * **serverless  invoke local  --function=helloWorld --path=event.json** this command is to pass event to lambda function
