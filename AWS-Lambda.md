@@ -57,8 +57,8 @@ example context object is which has details about request and execution limits.
 
 * Default time allocation is 6 ms. 
 * **serverless  invoke local  --function=helloWorld --path=event.json** this command is to pass event to lambda function
-
-Debugging of AWS Lambda functions
+***
+**Debugging of AWS Lambda functions**
 ***
 
 * console.log() statement logs into CloudWatch while running a lambda function in aws. 
@@ -66,7 +66,9 @@ Debugging of AWS Lambda functions
 > * That's why if you observe while creating a lambda function it asks for a role to create and if you see the default role that it creates 
 >   it has read and write policy on cloud watch. because lambda logs be default goes to cloudwatch. so cloudwatch needs access to write and read on cloud watch.
 ***
+* **serverless info** Display information about the service like endpoint, function name and all
 
+* API GateWay expects lambda function to return proper response JSON i.e it should contain response, body, status code. or else api gateway throws internal server error **Malformed Lambda proxy response error**.
 
  
 
