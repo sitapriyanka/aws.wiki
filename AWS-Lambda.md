@@ -36,8 +36,10 @@ Credentials
 
 What is event, context, callback in AWSLambda function signature
 ***
-event is a object that we send during triggering
+* event is a object that we send during triggering.
 example context object is which has details about request and execution limits.
+***
+
 * > context is  {
 * >   awsRequestId: 'id',
 * >   invokeid: 'id',
