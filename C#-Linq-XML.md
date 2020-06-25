@@ -1,4 +1,4 @@
-Using XDocument We can create to a file and Load the documents from a file.
+[For Pragim xml slides](https://csharp-video-tutorials.blogspot.com/2014/08/linq-to-xml-tutorial.html)Using XDocument We can create to a file and Load the documents from a file.
 **1. * XDocument,**
 **1. * XDeclaration**
 **1. * XComment**
