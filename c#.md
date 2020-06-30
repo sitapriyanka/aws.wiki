@@ -8,3 +8,8 @@ Q. XMLSerializer has a default limitation that it will not serialize a property 
    DataContract serializer - if a property that doesn't have a setter is decorated with DataContract attribute then dotnet rintime throws an excpetion.
 
 Q. Whenever a delegate is defined with delegate keyword, the compiler will creates a class that derives from a multicast delegate which in turn derives from delegate class. System. Delegate is the base class for all delegates. 
+
+Q. Deffered execution?
+A. Differed execution means - evaluation of the expression is actually delayed until its result is actually required. also called lazy evaluation. only one item in the list is processed in a single iteration. 
+Early evaluation is processing all the list once ..for example to compile Orderby() list has to evaluate all elements at once. 
+ToList() and ToArray() are used for early evaluation.
