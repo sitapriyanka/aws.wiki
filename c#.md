@@ -4,3 +4,5 @@
 * Q. What is implicit operator?
 * A. implicit operator is a type conversion operator that has an implicit keyword and does user defined type conversions. takes a class as input and returns a value so just by using the type will get the value. it is a syntactic sugar.
 
+Q. XMLSerializer has a default limitation that it will not serialize a property that does not have a setter. Same case with DataContratSerializer.
+   DataContract serializer - if a property that doesn't have a setter is decorated with DataContract attribute then dotnet rintime throws an excpetion.
