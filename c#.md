@@ -6,3 +6,5 @@
 
 Q. XMLSerializer has a default limitation that it will not serialize a property that does not have a setter. Same case with DataContratSerializer.
    DataContract serializer - if a property that doesn't have a setter is decorated with DataContract attribute then dotnet rintime throws an excpetion.
+
+Q. Whenever a delegate is defined with delegate keyword, the compiler will creates a class that derives from a multicast delegate which in turn derives from delegate class. System. Delegate is the base class for all delegates. 
